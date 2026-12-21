@@ -1,0 +1,86 @@
+PS C:\Users\HP\OneDrive\Desktop\memory allocation> python memory_allocator.py
+
+FIXED PARTITION - First Fit
+P1 -> 300 KB, waste=180 KB
+P2 -> 200 KB, waste=20 KB
+P3 -> 400 KB, waste=150 KB
+P4 -> 100 KB, waste=10 KB
+P5 -> 600 KB, waste=100 KB
+Internal fragmentation: 460 KB
+Unallocated memory: 0 KB
+
+VARIABLE PARTITION - First Fit
+P1 allocated at address 0
+P2 allocated at address 120
+P3 allocated at address 300
+P4 allocated at address 550
+P5 allocated at address 640
+
+Memory layout:
+0 - 119 | 120 KB | P1
+120 - 299 | 180 KB | FREE
+300 - 549 | 250 KB | P3
+550 - 639 | 90 KB | FREE
+640 - 1139 | 500 KB | P5
+1140 - 1599 | 460 KB | FREE
+Total free memory: 730 KB
+Largest hole: 460 KB
+External fragmentation: 270 KB
+Internal fragmentation: 0 KB
+
+FIXED PARTITION - Best Fit
+P1 -> 200 KB, waste=80 KB
+P2 -> 300 KB, waste=120 KB
+P3 -> 400 KB, waste=150 KB
+P4 -> 100 KB, waste=10 KB
+P5 -> 600 KB, waste=100 KB
+Internal fragmentation: 460 KB
+Unallocated memory: 0 KB
+
+VARIABLE PARTITION - Best Fit
+P1 allocated at address 0
+P2 allocated at address 120
+P3 allocated at address 300
+P4 allocated at address 550
+P5 allocated at address 640
+
+Memory layout:
+0 - 119 | 120 KB | P1
+120 - 299 | 180 KB | FREE
+300 - 549 | 250 KB | P3
+550 - 639 | 90 KB | FREE
+640 - 1139 | 500 KB | P5
+1140 - 1599 | 460 KB | FREE
+Total free memory: 730 KB
+Largest hole: 460 KB
+External fragmentation: 270 KB
+Internal fragmentation: 0 KB
+
+FIXED PARTITION - Worst Fit
+P1 -> 600 KB, waste=480 KB
+P2 -> 400 KB, waste=220 KB
+P3 -> 300 KB, waste=50 KB
+P4 -> 200 KB, waste=110 KB
+P5: Not allocated
+Internal fragmentation: 860 KB
+Unallocated memory: 100 KB
+
+VARIABLE PARTITION - Worst Fit
+P1 allocated at address 0
+P2 allocated at address 120
+P3 allocated at address 300
+P4 allocated at address 550
+P5 allocated at address 640
+
+Memory layout:
+0 - 119 | 120 KB | P1
+120 - 299 | 180 KB | FREE
+300 - 549 | 250 KB | P3
+550 - 639 | 90 KB | FREE
+640 - 1139 | 500 KB | P5
+1140 - 1599 | 460 KB | FREE
+Total free memory: 730 KB
+Largest hole: 460 KB
+External fragmentation: 270 KB
+Internal fragmentation: 0 KB
+PS C:\Users\HP\OneDrive\Desktop\memory allocation>                                     
